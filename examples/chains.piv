@@ -1,0 +1,17 @@
+chainVariable = <'Pivot is cool', 2021, true>;
+print(chainVariable); // <'Pivot is cool', 2021, true>
+print(chainVariable.length, chainVariable[1]);
+
+chainVariable[2] = false;
+push(chainVariable, <1, 2>);
+print(chainVariable);
+
+// Comparisons inside a chain go in parentheses, so `>` can close it.
+print(<(3 > 2), 1 + 1> + <'joined'>);
+
+total = 0;
+nums = <4, 8, 15, 16, 23, 42>;
+for (let i = 0; i < nums.length; i += 1) {
+    total += nums[i];
+}
+print('sum: ${total}');

@@ -1,0 +1,11 @@
+currentYear = 2021;
+print('Pivot was created in ${currentYear}');
+print('Next year is ${currentYear + 1}, and 7 squared is ${7 * 7}');
+
+name = "Sean";
+print("Double quotes work too, ${name}.");
+print('Escapes: tab[\t] quote[\'] dollar[\${not code}]');
+
+word = 'Pivot';
+print(word.length, word[0], type(word[0]), type(word));
+print('a' + 'b' + 1); // + with a string joins as text

@@ -1,0 +1,17 @@
+infVariable = inf;
+minusInfVariable = -inf;
+zero = ~inf;
+print(infVariable, minusInfVariable, zero);
+
+// `#` makes a deep copy; plain `=` shares the same chain.
+copySrc = <1, <2, 3>>;
+shared = copySrc;
+copyDst = #copySrc;
+copySrc[1][0] = 99;
+print(shared, copyDst);
+
+// `~` gives the blank value of the same type, and leaves the variable alone.
+copySrc = 'Pivot Programming Language';
+copyDst = ~copySrc;
+print('[${copyDst}]', copySrc);
+print(~5, ~true, ~<1, 2>, ~null);
