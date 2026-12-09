@@ -1,0 +1,14 @@
+// Top-level code runs first, then main() if the file has one.
+func main() {
+    integerNumber = 15;
+    floatNumber = 5.2;
+    letter = 'a';
+    word = 'Pivot';
+    trueCase = true;
+    nothing = null;
+    print(integerNumber, floatNumber, letter, word, trueCase, nothing);
+    print(type(integerNumber), type(letter), type(word), type(trueCase), type(nothing));
+    return inf;
+}
+
+print('top-level code runs first');
