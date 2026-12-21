@@ -1,0 +1,25 @@
+func fib(n) {
+    if (n < 2) {
+        return n;
+    }
+    return fib(n - 1) + fib(n - 2);
+}
+print(fib(15)); // 610
+
+// Functions are values and keep the scope they were made in.
+func counter() {
+    let count = 0;
+    return () => {
+        count += 1;
+        return count;
+    };
+}
+tick = counter();
+tick();
+tick();
+print(tick()); // 3
+
+func apply(f, value) {
+    return f(value);
+}
+print(apply(x => x * 10, 4), apply(fib, 10));

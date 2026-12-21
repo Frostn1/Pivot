@@ -1,0 +1,16 @@
+[project]
+name = "pivot-lang"
+version = "2.0.0"
+description = "Pivot: a small dynamic language with C-like syntax, string interpolation, chains and function hooks"
+readme = "README.md"
+requires-python = ">=3.8"
+
+[project.scripts]
+pivot = "pivot.__main__:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["pivot"]

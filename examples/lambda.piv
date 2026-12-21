@@ -1,0 +1,8 @@
+const add = (arg1, arg2) => {
+    return arg1 + arg2;
+};
+print(add(13, 8)); // 21
+
+// A lambda with one expression needs no braces or return.
+const square = x => x * x;
+print(square(9)); // 81

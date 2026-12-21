@@ -1,0 +1,21 @@
+// `pre` runs before a function, on each argument; what it returns is passed on.
+pre print(value) {
+    return '> ${value}';
+}
+
+func get(num) {
+    return num;
+}
+
+// `base` runs after a function, on its result; what it returns is the call's result.
+base get(num) {
+    return num * 2;
+}
+
+func main() {
+    let num = 3;
+    print(num);      // > 3
+    num = get(num);
+    print(num);      // > 6
+    return inf;
+}

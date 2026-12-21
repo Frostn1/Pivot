@@ -1,0 +1,8 @@
+// A `{ }` block is its own scope: `year` and `name` only exist inside it.
+{
+    const year = 2021;
+    let name = 'pivot';
+    print('${name} ${year}'); // pivot 2021
+}
+name = 'outside';
+print(name); // outside
